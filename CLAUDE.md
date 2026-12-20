@@ -8,13 +8,19 @@ Platforms: Android and Windows
 Mode: Offline single-player
 Development priority: Android performance and maintainable architecture.
 Source of Truth
+
 The project documentation is the source of truth.
+
 Before proposing or implementing changes, read:
-ARCHITECTURE (6).md
-CONTRACTS (6).md
-DECISIONS (6).md
-These documents currently reside in the repository root.
-Do not silently change approved contracts or architectural decisions.
+
+- "docs/ARCHITECTURE.md"
+- "docs/CONTRACTS.md"
+- "docs/DECISIONS.md"
+
+These documents reside in the "docs/" directory.
+
+Do not silently change approved contracts or architectural decisions. Any proposed changes must be documented in "docs/DECISIONS.md" before implementation.
+
 Development Rules
 Follow the documented architecture and contracts.
 Do not invent APIs or interfaces that conflict with the documentation.
@@ -39,3 +45,5 @@ Current Development Status
 Documentation and architecture design are being prepared.
 Do not assume that documented systems have already been implemented.
 Wait for explicit user approval before starting implementation.
+Approval Rule
+Do not begin implementation until the user explicitly approves the proposed changes.
